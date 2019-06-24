@@ -1,0 +1,5 @@
+linux-board-support-package-dragonboard845c (20190529180356-v2) buster; urgency=medium
+
+  * Add initial firmware package for dragonboard845c
+
+ -- Anibal Limon <anibal.limon@linaro.org>  Mon, 24 Jun 2019 18:06:44 -0500

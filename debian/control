@@ -1,0 +1,15 @@
+Source: linux-board-support-package-dragonboard845c
+Section: non-free/kernel
+Priority: optional
+Maintainer: Anibal Limon <anibal.limon@linaro.org>
+Standards-Version: 3.9.5
+Build-Depends: unzip, mtools, debhelper (>= 5)
+Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-board-support-package-dragonboard845c.git
+
+Package: firmware-qcom-dragonboard845c
+Architecture: all
+Section: non-free/kernel
+Description: Binary firmware for various Qualcomm drivers used on Dragonboard 845c
+ This package contains the binary firmware for GPU, USB, Venus, DSP hardware
+ coprocessors found on SDM845, which is the main SoC on the Dragonboard 845c.
+ .

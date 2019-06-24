@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+SHELL := sh -e
+VERSION := $(shell dpkg-parsechangelog -SVersion)
+
+UPSTREAM_SOURCE = RB3_firmware
+DIR_ORIG = $(UPSTREAM_SOURCE)_$(VERSION)
+ZIP_ORIG = $(UPSTREAM_SOURCE)_$(VERSION).zip
+
+override_dh_auto_build:
+	unzip -q $(ZIP_ORIG)
+	cp ./$(DIR_ORIG)/LICENSE.qcom.txt debian/copyright
+
+override_dh_auto_clean:
+	rm -rf $(DIR_ORIG)
+	rm -f debian/copyright
+
+%:
+	dh $@
