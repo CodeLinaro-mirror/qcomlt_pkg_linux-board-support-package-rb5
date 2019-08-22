@@ -7,7 +7,8 @@ DIR_ORIG = $(UPSTREAM_SOURCE)_$(VERSION)
 ZIP_ORIG = $(UPSTREAM_SOURCE)_$(VERSION).zip
 
 override_dh_auto_build:
-	unzip -q $(ZIP_ORIG)
+	mkdir -p $(DIR_ORIG)
+	unzip -q $(ZIP_ORIG) -d $(DIR_ORIG)
 	cp ./$(DIR_ORIG)/LICENSE.qcom.txt debian/copyright
 
 override_dh_auto_clean:
