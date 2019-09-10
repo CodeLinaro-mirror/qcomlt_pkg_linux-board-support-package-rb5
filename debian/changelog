@@ -1,3 +1,9 @@
+linux-board-support-package-dragonboard845c (20190529180356-v4) buster; urgency=medium
+
+  * Update firmware package to v4 release.
+
+ -- Anibal Limon <anibal.limon@linaro.org>  Tue, 10 Sep 2019 15:07:49 -0500
+
 linux-board-support-package-dragonboard845c (20190529180356-v3) buster; urgency=medium
 
   * Update firmware package to v3.
