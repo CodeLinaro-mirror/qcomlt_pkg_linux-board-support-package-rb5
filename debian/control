@@ -13,3 +13,8 @@ Description: Binary firmware for various Qualcomm drivers used on Dragonboard 84
  This package contains the binary firmware for GPU, USB, Venus, DSP hardware
  coprocessors found on SDM845, which is the main SoC on the Dragonboard 845c.
  .
+
+Package: network-manager-config-dragonboard845c
+Architecture: all
+Section: net
+Description: Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.

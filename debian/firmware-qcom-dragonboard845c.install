@@ -1,7 +1,7 @@
-RB3_firmware_20190529180356-v4/17-USB3-201-202-FW/K2026090.mem lib/firmware/
-RB3_firmware_20190529180356-v4/18-adreno-fw/a630*.* lib/firmware/
-RB3_firmware_20190529180356-v4/20-adsp_split/firmware/adsp*.* lib/firmware/qcom/sdm845/
-RB3_firmware_20190529180356-v4/21-cdsp_split/firmware/cdsp*.* lib/firmware/qcom/sdm845/
-RB3_firmware_20190529180356-v4/33-venus_split/venus.* lib/firmware/qcom/venus-5.2/
-RB3_firmware_20190529180356-v4/37-wlan_FW/wlanmdsp.mbn lib/firmware/
-RB3_firmware_20190529180356-v4/38-bdwlan_split/bdwlan*.* lib/firmware/
+RB3_firmware_20190529180356-v4+linaro1/17-USB3-201-202-FW/K2026090.mem lib/firmware/
+RB3_firmware_20190529180356-v4+linaro1/18-adreno-fw/a630*.* lib/firmware/
+RB3_firmware_20190529180356-v4+linaro1/20-adsp_split/firmware/adsp*.* lib/firmware/qcom/sdm845/
+RB3_firmware_20190529180356-v4+linaro1/21-cdsp_split/firmware/cdsp*.* lib/firmware/qcom/sdm845/
+RB3_firmware_20190529180356-v4+linaro1/33-venus_split/venus.* lib/firmware/qcom/venus-5.2/
+RB3_firmware_20190529180356-v4+linaro1/37-wlan_FW/wlanmdsp.mbn lib/firmware/
+RB3_firmware_20190529180356-v4+linaro1/38-bdwlan_split/bdwlan*.* lib/firmware/
