@@ -3,7 +3,7 @@ Section: non-free/kernel
 Priority: optional
 Maintainer: Anibal Limon <anibal.limon@linaro.org>
 Standards-Version: 3.9.5
-Build-Depends: unzip, mtools, debhelper (>= 5)
+Build-Depends: unzip, mtools, debhelper (>= 5), bash, python2
 Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-board-support-package-dragonboard845c.git
 
 Package: firmware-qcom-dragonboard845c

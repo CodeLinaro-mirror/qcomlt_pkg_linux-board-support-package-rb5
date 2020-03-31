@@ -1,3 +1,9 @@
+linux-board-support-package-dragonboard845c (20190529180356-v4+linaro2) unstable; urgency=medium
+
+  * Add board-2.bin firmware for ath10k.
+
+ -- Anibal Limon <anibal.limon@linaro.org>  Tue, 31 Mar 2020 14:36:18 -0600
+
 linux-board-support-package-dragonboard845c (20190529180356-v4+linaro1) unstable; urgency=medium
 
   * Add network-manager-config-dragonboard845c package to set eth mac address.
