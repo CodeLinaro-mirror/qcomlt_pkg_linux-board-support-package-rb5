@@ -15,7 +15,6 @@ override_dh_auto_build:
 	cp ./$(DIR_ORIG)/38-bdwlan_split/bdwlan*.* bdf
 	bash ./debian/ath10k_helpers/generate_board-2_json.sh bdf board-2.json
 	python2 ./debian/ath10k_helpers/ath10k-bdencoder -c board-2.json -o board-2.bin
-	ln -sf ../../ath10k/WCN3990/hw1.0/wlanmdsp.mbn wlanmdsp.mbn
 
 override_dh_auto_clean:
 	rm -rf $(DIR_ORIG)

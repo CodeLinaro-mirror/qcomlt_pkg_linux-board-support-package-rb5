@@ -4,4 +4,3 @@ RB3_firmware_20190529180356-v4+linaro2/20-adsp_split/firmware/adsp*.* lib/firmwa
 RB3_firmware_20190529180356-v4+linaro2/21-cdsp_split/firmware/cdsp*.* lib/firmware/qcom/sdm845/
 RB3_firmware_20190529180356-v4+linaro2/33-venus_split/venus.* lib/firmware/qcom/venus-5.2/
 board-2.bin lib/firmware/ath10k/WCN3990/hw1.0/
-wlanmdsp.mbn lib/firmware/qcom/sdm845/
