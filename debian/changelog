@@ -1,3 +1,9 @@
+linux-board-support-package-dragonboard845c (20190529180356-v4+linaro3) unstable; urgency=medium
+
+  * Removed WLAN DSP symlink.
+
+ -- Anibal Limon <anibal.limon@linaro.org>  Mon, 18 May 2020 13:58:56 -0500
+
 linux-board-support-package-dragonboard845c (20190529180356-v4+linaro2) unstable; urgency=medium
 
   * Add board-2.bin firmware for ath10k.
