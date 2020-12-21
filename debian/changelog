@@ -1,3 +1,9 @@
+linux-board-support-package-dragonboard845c (20190529180356-v4+linaro6) unstable; urgency=medium
+
+  * Fix installation of renesas firmware.
+
+ -- Anibal Limon <anibal.limon@linaro.org>  Mon, 21 Dec 2020 15:36:20 -0600
+
 linux-board-support-package-dragonboard845c (20190529180356-v4+linaro5) unstable; urgency=medium
 
   * Remove venus 5.2 installation now at firmware-qcom-soc.
