@@ -1,4 +1,4 @@
-RB3_firmware_20190529180356-v4+linaro6/17-USB3-201-202-FW/K2026090.mem lib/firmware/renesas_usb_fw.mem
+RB3_firmware_20190529180356-v4+linaro6/renesas_usb_fw.mem lib/firmware/
 RB3_firmware_20190529180356-v4+linaro6/18-adreno-fw/a630_zap*.* lib/firmware/qcom
 RB3_firmware_20190529180356-v4+linaro6/20-adsp_split/firmware/adsp*.* lib/firmware/qcom/sdm845/
 RB3_firmware_20190529180356-v4+linaro6/21-cdsp_split/firmware/cdsp*.* lib/firmware/qcom/sdm845/

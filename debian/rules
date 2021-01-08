@@ -16,6 +16,8 @@ override_dh_auto_build:
 	bash ./debian/ath10k_helpers/generate_board-2_json.sh bdf board-2.json
 	python2 ./debian/ath10k_helpers/ath10k-bdencoder -c board-2.json -o board-2.bin
 
+	cp ./$(DIR_ORIG)/17-USB3-201-202-FW/K2026090.mem ./$(DIR_ORIG)/renesas_usb_fw.mem
+
 override_dh_auto_clean:
 	rm -rf $(DIR_ORIG)
 	rm -f debian/copyright
