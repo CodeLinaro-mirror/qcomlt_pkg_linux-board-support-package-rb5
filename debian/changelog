@@ -1,3 +1,9 @@
+linux-board-support-package-rb5 (20210118133815-v2) unstable; urgency=medium
+
+  * Add initial firmware package for rb5.
+
+ -- Dmitry Baryshkov <dmitry.baryshkov@linaro.org>  Tue, 19 Jan 2021 09:58:17 +0300
+
 linux-board-support-package-dragonboard845c (20190529180356-v4+linaro6) unstable; urgency=medium
 
   * Fix installation of renesas firmware.

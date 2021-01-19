@@ -1,20 +1,15 @@
-Source: linux-board-support-package-dragonboard845c
+Source: linux-board-support-package-rb5
 Section: non-free/kernel
 Priority: optional
 Maintainer: Anibal Limon <anibal.limon@linaro.org>
-Standards-Version: 3.9.5
-Build-Depends: unzip, mtools, debhelper (>= 5), bash, python2
-Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-board-support-package-dragonboard845c.git
+Standards-Version: 4.5.1
+Build-Depends: unzip, debhelper (>= 10~), python3
+Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-board-support-package-rb5.git
 
-Package: firmware-qcom-dragonboard845c
+Package: firmware-qcom-rb5
 Architecture: all
-Section: non-free/kernel
-Description: Binary firmware for various Qualcomm drivers used on Dragonboard 845c
- This package contains the binary firmware for GPU, USB, Venus, DSP hardware
- coprocessors found on SDM845, which is the main SoC on the Dragonboard 845c.
+Depends: ${misc:Depends}
+Description: Binary firmware for various Qualcomm drivers used on Robotics RB5
+ This package contains the binary firmware for GPU, Venus, DSP hardware
+ coprocessors found on SM8250, which is the main SoC on the Robotics RB5.
  .
-
-Package: network-manager-config-dragonboard845c
-Architecture: all
-Section: net
-Description: Network Manager configuration to generate MAC ethernet address on Dragonboard 845c.

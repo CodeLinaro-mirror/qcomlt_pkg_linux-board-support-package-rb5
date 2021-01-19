@@ -1,2 +1,11 @@
 *~
-RB3_firmware_*.zip
+RB5_firmware_*.zip
+/RB5_firmware_*
+/*.*
+/bdf
+debian/*.substvars
+debian/.debhelper
+debian/copyright
+debian/debhelper-build-stamp
+debian/files
+debian/firmware-qcom-rb5
