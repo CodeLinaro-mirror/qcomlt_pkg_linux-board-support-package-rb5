@@ -1,3 +1,9 @@
+linux-board-support-package-rb5 (20210118133815-v2+linaro1) unstable; urgency=medium
+
+  * Fix venus firmware installation paths.
+
+ -- Dmitry Baryshkov <dmitry.baryshkov@linaro.org>  Thu, 04 Feb 2021 17:44:25 +0300
+
 linux-board-support-package-rb5 (20210118133815-v2) unstable; urgency=medium
 
   * Add initial firmware package for rb5.
