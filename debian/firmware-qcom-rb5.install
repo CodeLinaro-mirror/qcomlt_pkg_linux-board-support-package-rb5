@@ -1,12 +1,7 @@
-RB5_firmware_*/18-adreno-fw/a650_gmu.bin lib/firmware/qcom
-RB5_firmware_*/18-adreno-fw/a650_sqe.fw lib/firmware/qcom
 RB5_firmware_*/18-adreno-fw/a650_zap.mdt lib/firmware/qcom
 RB5_firmware_*/18-adreno-fw/a650_zap.b* lib/firmware/qcom
-# dh_install can not rename files, so make a copy in rules, file a650_zap.elf
-a650_zap.mbn lib/firmware/qcom/sm8250/
-RB5_firmware_*/20-adsp_split/adsp*.* lib/firmware/qcom/sm8250/
-RB5_firmware_*/21-cdsp_split/cdsp*.* lib/firmware/qcom/sm8250/
-RB5_firmware_*/39-jsn/adsp*.jsn lib/firmware/qcom/sm8250/
-RB5_firmware_*/39-jsn/cdsp*.jsn lib/firmware/qcom/sm8250/
-RB5_firmware_*/33-venus_split/venus.* lib/firmware/qcom/vpu-1.0/
+RB5_firmware_*/20-adsp_split/adsp.mdt lib/firmware/qcom/sm8250/
+RB5_firmware_*/20-adsp_split/adsp.b* lib/firmware/qcom/sm8250/
+RB5_firmware_*/21-cdsp_split/cdsp.mdt lib/firmware/qcom/sm8250/
+RB5_firmware_*/21-cdsp_split/cdsp.b* lib/firmware/qcom/sm8250/
 board-2.bin lib/firmware/ath11k/QCA6390/hw2.0/
