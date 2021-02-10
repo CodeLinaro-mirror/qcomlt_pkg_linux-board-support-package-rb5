@@ -1,6 +1,14 @@
+linux-board-support-package-rb5 (20210118133815-v2+linaro2) unstable; urgency=medium
+
+  * d/control: depend on new firmware-qcom-soc providing sm8250 firmware
+  * d/firmware-qcom-rb5.install: stop installing squashed firmware
+
+ -- Dmitry Baryshkov <dmitry.baryshkov@linaro.org>  Thu, 11 Feb 2021 00:09:49 +0300
+
 linux-board-support-package-rb5 (20210118133815-v2+linaro1) unstable; urgency=medium
 
   * Fix venus firmware installation paths.
+  * Fix ZIP file name in debian/rules.
 
  -- Dmitry Baryshkov <dmitry.baryshkov@linaro.org>  Thu, 04 Feb 2021 17:44:25 +0300
 
