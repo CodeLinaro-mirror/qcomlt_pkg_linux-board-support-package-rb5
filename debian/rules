@@ -1,6 +1,6 @@
 #!/usr/bin/make -f
 SHELL := sh -e
-VERSION := $(shell dpkg-parsechangelog -SVersion | sed -e 's/+linaro.*//g')
+VERSION := $(shell dpkg-parsechangelog -SVersion | sed -e 's/^[0-9]\+://g'  -e 's/+linaro.*//g')
 
 UPSTREAM_SOURCE = RB5_firmware
 DIR_ORIG = $(UPSTREAM_SOURCE)_$(VERSION)
