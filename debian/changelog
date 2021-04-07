@@ -1,8 +1,12 @@
-linux-board-support-package-rb5 (1:20210331-v4) UNRELEASED; urgency=medium
+linux-board-support-package-rb5 (1:20210331-v4) unstable; urgency=medium
 
   * d/changelog: Set epoch to 1 because the version went backwards.
+  * d/rules: handle epoch in the package version
+  * d/rules: simplify ath11k board file generation
+  * d/control: replace old a650 firmware in firmware-qcom-soc
+  * d/firmware-qcom-rb5.install: install a650 firmware
 
- -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Wed, 07 Apr 2021 23:34:11 +0300
+ -- Dmitry Baryshkov <dmitry.baryshkov@linaro.org>  Wed, 07 Apr 2021 23:49:15 +0300
 
 linux-board-support-package-rb5 (20210118133815-v2+linaro2) unstable; urgency=medium
 
