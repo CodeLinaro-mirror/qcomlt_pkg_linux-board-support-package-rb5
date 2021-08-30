@@ -8,7 +8,7 @@ Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-boa
 
 Package: firmware-qcom-rb5
 Architecture: all
-Depends: ${misc:Depends}, firmware-qcom-soc (>= 20210208~)
+Depends: ${misc:Depends}, firmware-qcom-soc (>= 20210427~)
 Replaces: firmware-qcom-soc (<= 20210403~)
 Description: Binary firmware for various Qualcomm drivers used on Robotics RB5
  This package contains the binary firmware for GPU, Venus, DSP hardware
