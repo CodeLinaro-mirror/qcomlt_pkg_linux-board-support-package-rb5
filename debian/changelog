@@ -1,3 +1,11 @@
+linux-board-support-package-rb5 (1:20210331-v4+linaro1) unstable; urgency=medium
+
+  * d/firmware-qcom-rb5.install: drop a650 firmware being part of firmware-qcom-soc
+  * d/control: bump firmware-qcom-soc dependency to get new a650 fw
+  * d/firmware-qcom-rb5.install: include DSP fs image
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Mon, 30 Aug 2021 11:25:07 +0300
+
 linux-board-support-package-rb5 (1:20210331-v4) unstable; urgency=medium
 
   * d/changelog: Set epoch to 1 because the version went backwards.
