@@ -11,11 +11,6 @@ override_dh_auto_build:
 	unzip -q $(ZIP_ORIG) -d $(DIR_ORIG)
 	cp ./$(DIR_ORIG)/LICENSE.qcom.txt debian/copyright
 
-	bash ./debian/ath10k_helpers/generate_board-2_json.sh ./$(DIR_ORIG)/38-bdwlan_split/ board-2.json
-	python3 ./debian/ath10k_helpers/ath10k-bdencoder -m ath11k -c board-2.json -o board-2.bin
-
-	cp ./$(DIR_ORIG)/18-adreno-fw/a650_zap.elf a650_zap.mbn
-
 override_dh_auto_clean:
 	if [ -d $(DIR_ORIG) ] ; then chmod u+w $(DIR_ORIG) -R ; fi
 	rm -rf $(DIR_ORIG)

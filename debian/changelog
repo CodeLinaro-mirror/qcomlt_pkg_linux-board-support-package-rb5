@@ -1,3 +1,12 @@
+linux-board-support-package-rb5 (1:20210331-v4+linaro2) UNRELEASED; urgency=medium
+
+  * Update debian/compat
+  * Drop mdt+bNN files not used anymore
+  * Update to use newer firmware-nonfree, which includes e.g. board data, ZAP
+    shader, etc.
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Thu, 20 Oct 2022 16:43:22 +0300
+
 linux-board-support-package-rb5 (1:20210331-v4+linaro1) unstable; urgency=medium
 
   * d/firmware-qcom-rb5.install: drop a650 firmware being part of firmware-qcom-soc

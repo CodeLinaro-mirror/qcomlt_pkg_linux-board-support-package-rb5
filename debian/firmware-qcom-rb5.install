@@ -1,12 +1,2 @@
-# split zap shader for backwards compatibility
-RB5_firmware_*/18-adreno-fw/a650_zap.mdt lib/firmware/qcom
-RB5_firmware_*/18-adreno-fw/a650_zap.b* lib/firmware/qcom
-# split *DSP firmware for backwards compatibility
-RB5_firmware_*/20-adsp_split/adsp.mdt lib/firmware/qcom/sm8250/
-RB5_firmware_*/20-adsp_split/adsp.b* lib/firmware/qcom/sm8250/
-RB5_firmware_*/21-cdsp_split/cdsp.mdt lib/firmware/qcom/sm8250/
-RB5_firmware_*/21-cdsp_split/cdsp.b* lib/firmware/qcom/sm8250/
 # DSP fs image
 RB5_firmware_*/08-dspso/dspso.bin lib/firmware/qcom/sm8250/
-# WiFi board data
-board-2.bin lib/firmware/ath11k/QCA6390/hw2.0/

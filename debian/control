@@ -3,14 +3,14 @@ Section: non-free/kernel
 Priority: optional
 Maintainer: Anibal Limon <anibal.limon@linaro.org>
 Standards-Version: 4.5.1
-Build-Depends: unzip, debhelper (>= 10~), python3
+Build-Depends: unzip, debhelper-compat (= 12)
 Vcs-Browser: https://git.linaro.org/landing-teams/working/qualcomm/pkg/linux-board-support-package-rb5.git
 
 Package: firmware-qcom-rb5
 Architecture: all
-Depends: ${misc:Depends}, firmware-qcom-soc (>= 20210427~)
-Replaces: firmware-qcom-soc (<= 20210403~)
+Depends: ${misc:Depends}, firmware-qcom-soc (>= 20220913~)
+Replaces: firmware-qcom-soc (<= 20220913~)
 Description: Binary firmware for various Qualcomm drivers used on Robotics RB5
- This package contains the binary firmware for GPU, Venus, DSP hardware
- coprocessors found on SM8250, which is the main SoC on the Robotics RB5.
+ This package contains the binary firmware for the SM8250, which is the main
+ SoC on the Robotics RB5.
  .
