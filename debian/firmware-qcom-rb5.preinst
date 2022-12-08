@@ -1,9 +1,0 @@
-#!/bin/sh
-
-set -e
-
-if [ "$1" = "install" ]; then
-	dpkg-divert --package #PACKAGE# --add --rename /lib/firmware/ath11k/QCA6390/hw2.0/board-2.bin
-fi
-
-#DEBHELPER#
