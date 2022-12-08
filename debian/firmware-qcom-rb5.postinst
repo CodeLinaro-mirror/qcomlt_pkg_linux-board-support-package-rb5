@@ -1,0 +1,13 @@
+#!/bin/sh
+
+set -e
+
+if [ "$1" = "configure" ] ; then
+  # Removing the diversion if it still exists.
+  if dpkg-divert --list firmware-qcom-rb5 | grep -q board-2.bin ; then
+    dpkg-divert --package #PACKAGE# --remove --rename \
+      /lib/firmware/ath11k/QCA6390/hw2.0/board-2.bin
+  fi
+fi
+
+#DEBHELPER#
