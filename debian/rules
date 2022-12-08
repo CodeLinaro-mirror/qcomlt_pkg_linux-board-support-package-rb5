@@ -14,9 +14,7 @@ override_dh_auto_build:
 override_dh_auto_clean:
 	if [ -d $(DIR_ORIG) ] ; then chmod u+w $(DIR_ORIG) -R ; fi
 	rm -rf $(DIR_ORIG)
-	rm -rf board-2.bin board-2.json
 	rm -f debian/copyright
-	rm -f a650_zap.mbn
 
 %:
 	dh $@
