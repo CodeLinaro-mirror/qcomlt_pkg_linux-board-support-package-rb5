@@ -1,3 +1,10 @@
+linux-board-support-package-rb5 (1:20210331-v4+linaro4) unstable; urgency=medium
+
+  * debian: drop ath10k_helpers, unused now
+  * d/firmware-qcom-rb5.postinst: add script to remove board-2.bin diversion on upgrade
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Thu, 08 Dec 2022 19:59:32 +0300
+
 linux-board-support-package-rb5 (1:20210331-v4+linaro3) unstable; urgency=medium
 
   * debian: drop diversion of board-2.bin
