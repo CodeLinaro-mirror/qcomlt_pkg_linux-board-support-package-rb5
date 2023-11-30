@@ -1,3 +1,9 @@
+linux-board-support-package-rb5 (1:20210331-v4+linaro5) unstable; urgency=medium
+
+  * d/rules: move files from / to /usr if required
+
+ -- Dmitry Baryshkov <dbaryshkov@gmail.com>  Thu, 30 Nov 2023 22:56:12 +0200
+
 linux-board-support-package-rb5 (1:20210331-v4+linaro4) unstable; urgency=medium
 
   * debian: drop ath10k_helpers, unused now

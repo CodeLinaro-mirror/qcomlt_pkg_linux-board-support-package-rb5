@@ -16,5 +16,10 @@ override_dh_auto_clean:
 	rm -rf $(DIR_ORIG)
 	rm -f debian/copyright
 
+# comaptibility with old and new Debian repos.
+override_dh_installdeb:
+	dh_installdeb
+	if command -v dh_movetousr >/dev/null; then dh_movetousr; fi
+
 %:
 	dh $@
